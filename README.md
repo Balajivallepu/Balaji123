@@ -1,15 +1,19 @@
 # Balaji Vallepu
 
 
+
 <div align="center">
 
 # 👋 HELLO, I'M BALAJI VALLEPU
 
 ### 💻 MCA Data Science Student | Python Developer | AI & ML Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Python+Developer;Data+Science+Enthusiast;Machine+Learning+Learner;AI+%26+Data+Analytics" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=8B5CF6&center=true&vCenter=true&width=650&lines=Python+Developer+%F0%9F%90%8D;Data+Science+Enthusiast+%F0%9F%93%8A;Machine+Learning+Learner+%F0%9F%A4%96;AI+%26+Data+Analytics+%F0%9F%9A%80" />
 
 📍 India | 🎓 Alliance University
+
+[![GitHub](https://img.shields.io/badge/GitHub-Balaji-181717?style=for-the-badge&logo=github)](https://github.com/balajivallepu)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://balajivallepu.github.io/PROFILE-_portfolio-/)
 
 </div>
 
@@ -17,50 +21,71 @@
 
 ## 🌟 ABOUT ME
 
-- 🎓 Pursuing MCA in Data Science.
-- 🐍 Interested in Python and SQL.
-- 🤖 Learning Artificial Intelligence and Machine Learning.
-- 📊 Interested in Power BI and Data Analytics.
-- ☁️ Exploring Cloud Computing and Generative AI.
-- 🚀 Building practical projects and improving my skills.
+- 🎓 MCA Data Science Student.
+- 🐍 Python and SQL Developer.
+- 📊 Interested in Data Analytics and Visualization.
+- 🤖 Learning Machine Learning, NLP and Generative AI.
+- 🚀 Building practical projects and exploring new technologies.
 
 ---
 
-## 🛠️ TECH STACK
+## 🛠️ TECHNOLOGIES & TOOLS
+
+<div align="center">
 
 ### 💻 Programming
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,mysql,java" />
 
-### 📊 Data Analytics
+### 📊 Data Science & Analytics
+<img src="https://skillicons.dev/icons?i=pandas,sklearn,anaconda" />
+
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-### 🤖 AI & MACHINE LEARNING
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-8E44AD?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
+### ⚙️ Development Tools
+<img src="https://skillicons.dev/icons?i=vscode,git,github,jupyter,html,css" />
 
-### ⚙️ TOOLS
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+</div>
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 🚀 MY FEATURED PROJECTS
 
-### 🤖 Fake Job Posting Detection
-- Machine learning application for identifying potentially fraudulent job postings.
-- Python, Pandas, Scikit-learn, Random Forest and Streamlit.
+<div align="center">
 
-### 📊 Business Data Analysis Dashboard
-- Interactive business analytics and KPI dashboard.
-- Power BI, Power Query, SQL and Excel.
+<a href="https://github.com/balajivallepu/AI-Powered-Fake-Job-Posting-Detection-System">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=balajivallepu&repo=AI-Powered-Fake-Job-Posting-Detection-System&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/balajivallepu/STOCK_EXCHANGE_PREDICTION_DASHBOARD">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=balajivallepu&repo=STOCK_EXCHANGE_PREDICTION_DASHBOARD&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/balajivallepu/Data_Analytics-_for_Bussiness">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=balajivallepu&repo=Data_Analytics-_for_Bussiness&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/balajivallepu/NLP-Based-Chatbot-for-University-Students">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=balajivallepu&repo=NLP-Based-Chatbot-for-University-Students&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/balajivallepu/PROFILE-_portfolio-">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=balajivallepu&repo=PROFILE-_portfolio-&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/balajivallepu/Data_Mining_Big_Data_Analytics">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=balajivallepu&repo=Data_Mining_Big_Data_Analytics&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+### 🔗 More Repositories
+
+- [NLP Projects](https://github.com/balajivallepu/Nlp_projects)
+- [Deep Learning](https://github.com/balajivallepu/DL)
+- [Machine Learning](https://github.com/balajivallepu/ML)
+- [Stock Exchange Predictor](https://github.com/balajivallepu/Stock-Exchange-Predictor)
+- [ML YouTube Video Summarizer](https://github.com/balajivallepu/ML_Youtube_Video_Summarizer)
 
 ---
 
@@ -68,21 +93,21 @@
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=balajivallepu&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=balajivallepu&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=balajivallepu&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img width="60%" src="https://streak-stats.demolab.com?user=balajivallepu&theme=tokyonight&hide_border=true" />
+<img width="65%" src="https://streak-stats.demolab.com?user=balajivallepu&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🐍 CONTRIBUTION SNAKE
+## 🐍 MY CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/balajivallepu/balajivallepu/output/github-contribution-grid-snake-dark.svg" />
+<img src="https://raw.githubusercontent.com/balajivallepu/balajivallepu/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 
 </div>
 
@@ -92,18 +117,16 @@
 
 <div align="center">
 
-<a href="https://github.com/balajivallepu">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/balajivallepu)
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://balajivallepu.github.io/PROFILE-_portfolio-/)
 
 </div>
 
 <div align="center">
 
-### ⭐ THANK YOU FOR VISITING MY PROFILE!
+### 💜 THANK YOU FOR VISITING MY PROFILE!
+
+⭐ Explore my repositories and let's connect!
 
 </div>
